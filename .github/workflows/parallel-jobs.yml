@@ -8,8 +8,8 @@ jobs:
     second:
         runs-on: ubuntu-latest
         steps:
-            - run: sleep && echo "Second job"
+            - run: sleep 10 && echo "Second job"
     third: 
         runs-on: ubuntu-latest
         steps:
-            - run: sleep && echo "Third job"
+            - run: sleep 10 && echo "Third job"
