@@ -1,0 +1,11 @@
+name: Matrix
+on: push
+jobs:
+    print:
+        strategy:
+            matrix:
+                os: [ubuntu-latest, windows-latest, macos-latest] # 세 개의 runner에서 job tlfogd
+        runs-on: ${{ matrix.os }}
+        steps:
+            - run: echo "${RUNNER_OS}"
+              shell: bash
