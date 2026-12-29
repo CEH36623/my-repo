@@ -1,0 +1,5 @@
+* @octocat
+
+*.txt @example-org/octocat-team
+
+.github/workflows/ @github @example-org/octocat-team
