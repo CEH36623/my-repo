@@ -1,0 +1,9 @@
+changelog: #자동으로 릴리스 노트 작성
+  categories:
+    - title: Enhancement
+      labels:
+        - Enhancement
+    - title: Bug Fixes
+      labels:
+        - bug
+        - fixes

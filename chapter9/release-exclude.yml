@@ -1,0 +1,10 @@
+changelog:
+  categroies:
+    - title: Enhancement
+      labels:
+        - enhancement
+  exclude:
+    labels:
+      - dependencies
+    authors:
+      - dependabot
