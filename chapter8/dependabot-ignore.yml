@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: daily
+    ignore:
+      - dependency-name: actions/upload-aritifact
+        versions: #제외할 버전
+           - 4.3.0
+           - 4.3.1
+      - dependency-name: 'acions/*'
+        upadate-types:
+           - version-update:semver-major
